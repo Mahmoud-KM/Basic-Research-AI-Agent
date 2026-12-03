@@ -1,0 +1,4 @@
+openai>=1.40
+tavily-python>=0.5
+python-dotenv>=1.0
+requests>=2.31
